@@ -8,8 +8,9 @@ personal configuration, profiles, logs, or compiled binaries.
 
 ## Contents
 
-- `Scripts/main.lua` - UE4SS Lua mod, stock Mods Menu descriptor, bindings and
-  automatic music logic.
+- `main.lua` (repository root) - UE4SS Lua mod, stock Mods Menu descriptor,
+  bindings and automatic music logic. In the installed mod this file is placed
+  at `Scripts/main.lua`.
 - `Music/LyricPlayer.cs` - small .NET Framework 4.8 WPF media player.
 - `Music/PadState.cs` - small .NET Framework 4.8 XInput state reader.
 
